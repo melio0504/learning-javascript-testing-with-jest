@@ -1,0 +1,23 @@
+{
+  "name": "learning-javascript-testing-with-jest",
+  "version": "1.0.0",
+  "description": "This is just me learning how to do testing in JavaScript.",
+  "homepage": "https://github.com/melio0504/learning-javascript-testing-with-jest#readme",
+  "bugs": {
+    "url": "https://github.com/melio0504/learning-javascript-testing-with-jest/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/melio0504/learning-javascript-testing-with-jest.git"
+  },
+  "license": "MIT",
+  "author": "Romelio Teodoro <hello@romelioteodoro.dev> (https://github.com/melio0504)",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.0",
+    "jest": "^30.2.0"
+  }
+}
