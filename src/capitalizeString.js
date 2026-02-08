@@ -1,3 +1,5 @@
 export default function capitalizeString(string) {
-  // Code here
+  if (!string) return string;
+
+  return string.charAt(0).toUpperCase() + string.slice(1);
 };
