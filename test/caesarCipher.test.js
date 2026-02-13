@@ -1,4 +1,4 @@
-import caesarCipher from '../src/caesarCipher'; // Adjust path as needed
+import caesarCipher from '../src/caesarCipher';
 
 describe('caesarCipher test', () => {
   test('shifts lowercase letters correctly', () => {
